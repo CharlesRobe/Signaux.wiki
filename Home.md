@@ -4,7 +4,7 @@ Pour clone sur votre machine :
 git clone git@github.com:CharlesRobe/Signaux.wiki.git
 ```
 
-⛔ AI slop: Ce wiki n'a pas été intégralement rédigé par un outil d'intelligence artificielle générative. Si une section déroge à cette règle, un disclaimer sera explicitement indiqué au-dessus de la section concernée.
+⛔ AI slop: Ce wiki n'a pas été rédigé par un outil d'intelligence artificielle générative. Si une section déroge à cette règle, un disclaimer sera explicitement indiqué au-dessus de la section concernée.
 
 ## Étudiants
 
